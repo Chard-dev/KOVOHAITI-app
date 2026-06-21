@@ -1,0 +1,20 @@
+# Java / Spring Boot
+target/
+*.class
+*.jar
+*.war
+
+# MySQL
+*.sql
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Node
+node_modules/
+
+# OS Windows
+Thumbs.db
+desktop.ini
